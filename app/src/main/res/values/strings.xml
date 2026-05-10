@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Nomad Convert</string>
+    <string name="input_hint">Enter conversion (e.g., 50 kg to lbs)</string>
+    <string name="Favorites">Favorites</string>
+    <string name="settings">Settings</string>
+    <string name="results">Results will appear here</string>
+
+</resources>
